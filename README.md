@@ -8,7 +8,7 @@
     What Is Raise Animals?
   </h3>
   <p>
-    <strong><a href="https://raise-animals.github.io" target="_blank" style="color: #48B0F6; text-decoration: none;">Raise Animals Game Online</a></strong> is a cozy farming and pet-raising simulator on <strong>Roblox</strong>, created by <em>Raise Animals Studio</em>. 
+    <strong><a href="https://crossy-road.io/raising-animals" target="_blank" style="color: #48B0F6; text-decoration: none;">Raise Animals Game Online</a></strong> is a cozy farming and pet-raising simulator on <strong>Roblox</strong>, created by <em>Raise Animals Studio</em>. 
     Inspired by <em>Grow a Garden</em>, this spin-off shifts the spotlight from crops to creatures — letting players collect, care for, and trade adorable animals while expanding their dream farm. 
     Starting from a small plot and one starter pet, you’ll grow into a thriving ranch filled with tourists, profits, and rare species. 
     With millions of visits and a loyal player base as of <strong>October 2025</strong>, this title has become one of Roblox’s most beloved simulators.
